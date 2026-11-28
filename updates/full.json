@@ -1,0 +1,10 @@
+{
+    "channel": "full",
+    "code": "50600",
+    "version": "5.5.100-beta",
+    "url": "files/full-50600.bin",
+    "sha256": "a14848ed3375e09c0ca8c408b997398f253c8459c9f42884eae7c643b0d86039",
+    "enc": "aes-gcm",
+    "sig": "rmpMaiPEUKxTqemS9N821npsU3fpvxBnGsppTIUbGGw06OGqhuPdc1ediIfa2iKLvVKvD00DbTyJmayc6vh/Ag==",
+    "ts": 1795902084384
+}

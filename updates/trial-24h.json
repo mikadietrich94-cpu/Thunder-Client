@@ -1,0 +1,10 @@
+{
+    "channel": "trial-24h",
+    "code": "50600",
+    "version": "5.5.100-beta",
+    "url": "files/trial-24h-50600.bin",
+    "sha256": "f193734b5ab5971e47d26563fa51f6ffbda19090c6bab046a9454f1799711b59",
+    "enc": "aes-gcm",
+    "sig": "IZ1LHUqkygJhNkqbJzKg0B8oqphtO1huVMhEe8N2j5g8bpN0PGKB9IBf4FIymBkU/zsBoJn050UZ6ck82+VBBA==",
+    "ts": 1795902099327
+}

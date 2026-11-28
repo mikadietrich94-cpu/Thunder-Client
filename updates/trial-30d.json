@@ -1,0 +1,10 @@
+{
+    "channel": "trial-30d",
+    "code": "50600",
+    "version": "5.5.100-beta",
+    "url": "files/trial-30d-50600.bin",
+    "sha256": "56cc125b8991283d7688e92a3ffaa6da4a5cd750c8a91d026dab38e03cff2de6",
+    "enc": "aes-gcm",
+    "sig": "+AdjYESferwjbAK/PvtE7gA7mzCkLLSl/5Cxuxw8xzsWuo0UJpntrRllKdDYBaYuV1BVnl/Yao+E7aHprn9TBg==",
+    "ts": 1795902123687
+}
