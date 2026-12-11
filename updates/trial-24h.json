@@ -1,10 +1,10 @@
 {
     "channel": "trial-24h",
-    "code": "50603",
-    "version": "5.5.103-beta",
-    "url": "files/trial-24h-50603.bin",
-    "sha256": "df18c87827a9f6ffe2acad76f11cd4dfebb3b66e33415147e6b5ca733ac5eb9d",
+    "code": "50604",
+    "version": "5.5.104-beta",
+    "url": "files/trial-24h-50604.bin",
+    "sha256": "ab6bde8b385b6c78fbb682988e9b0a8a9cd0dfc3e63f757ade84e32cae17d46d",
     "enc": "aes-gcm",
-    "sig": "e9B+pLHqt97AL9wlGWcS3OViGSngL24qePARyRF8KvoNkVw8VhXbXQijgCPp9ruI27ZO4F/71bjNXiwsOFQMAg==",
-    "ts": 1796671835557
+    "sig": "f6cQ54LbZM+8+AzFW8C71ooEb7ZisUuT3rUTEkuUGPcGQpsG6BOmtPxJnaVP2yqhRrjM68HLM5IXsTUHFNWqBg==",
+    "ts": 1797025099209
 }
