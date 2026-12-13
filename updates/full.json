@@ -1,10 +1,10 @@
 {
     "channel": "full",
-    "code": "50604",
-    "version": "5.5.104-beta",
-    "url": "files/full-50604.bin",
-    "sha256": "77705af349e17be65e9d151963f64c6ac33ad2003608d1e37ab911dd0d4d8e3a",
+    "code": "50605",
+    "version": "5.5.105-beta",
+    "url": "files/full-50605.bin",
+    "sha256": "1fa2bda216e4df12431f16aa538b53d58e22e774021f59f96b59604eb7a7dbfb",
     "enc": "aes-gcm",
-    "sig": "NmrDJhxEdfBgEBy6CLXdQk1cqfK3Uu/O1+wYbq60M7/Ap3iMWZRh0kXpzB+B4mYlzom68gm4aBPpgvSGQffDBQ==",
-    "ts": 1797025084230
+    "sig": "xxyYtHZrORPen1SIxmwx708T3bFqTT07iOe9P5l2zeVbEDRF2+VgajTTUi8vVaQECTZc0nQpMTssKpngyxQkBQ==",
+    "ts": 1797182296718
 }
