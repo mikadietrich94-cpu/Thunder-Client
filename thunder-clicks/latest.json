@@ -1,0 +1,23 @@
+{
+  "version": "1.9.9",
+  "changelog": [
+    "Hotbar counts follow what really happens: a used crystal only counts down once it appears in the world",
+    "A crystal the server refused never counts down",
+    "Used items only disappear once the hotbar shows their slot (matches the slower clip hotbar)",
+    "Settings: modules you switch in the menu before joining a world stay the way you set them",
+    "Menu shows saved modules as on before you join a world",
+    "Settings are written within half a second and when the menu closes; locked files are retried, broken files are kept as a copy",
+    "Server protection: on multiplayer servers every module that plays for you is off; chat names them; allow a server in Client \u2192 Server protection",
+    "\"Safe mode\" is now \"Human timing\" \u2013 it is no ban protection"
+  ],
+  "files": {
+    "1.21.11": {
+      "url": "https://raw.githubusercontent.com/mikadietrich94-cpu/Thunder-Client/main/thunder-clicks/files/Thunder-Clicks-1.9.9-mc1.21.11.jar",
+      "sha256": "bfe5efa55215f20070485e6169eddcc3b48400407ac4db77c56ec527d9fba09e"
+    },
+    "26.1.2": {
+      "url": "https://raw.githubusercontent.com/mikadietrich94-cpu/Thunder-Client/main/thunder-clicks/files/Thunder-Clicks-1.9.9-mc26.1.2.jar",
+      "sha256": "4e9a294c2c00d34ccc1b12fa431f57595dc58ad287461784f09e22b4d43a20a2"
+    }
+  }
+}
