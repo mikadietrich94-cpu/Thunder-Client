@@ -1,0 +1,16 @@
+{
+ "version": "0.9.0-beta.5",
+ "size": 106322359,
+ "sha256": "ffa3488838d33784f25c7d70fe558ab7a94c57fffb0274c7aca572eaf0697e9b",
+ "signature": "Rhc0nS/qSecnQqXAxhR95g7ebs/ozDBEq/nGXolnKouJB4fuAEvd7pwYw5dhllsdT7E2tAXDBLwGWMzaJ7zODA==",
+ "parts": [
+  {
+   "file": "files/setup-0.9.0-beta.5.part1",
+   "size": 60000000
+  },
+  {
+   "file": "files/setup-0.9.0-beta.5.part2",
+   "size": 46322359
+  }
+ ]
+}

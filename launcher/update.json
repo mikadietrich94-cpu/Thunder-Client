@@ -1,0 +1,8 @@
+{
+ "version": "0.9.0-beta.5",
+ "sha256": "4b9ad54bd9efca48bfa30d7688e267db7349f72d5831557f99f0f2de90d71eab",
+ "size": 41457895,
+ "url": "https://github.com/mikadietrich94-cpu/Thunder-Client/raw/main/launcher/files/ThunderLauncher-0.9.0-beta.5.jar",
+ "notes": "NEU\n- Garderobe mit Gruppen und Suche: Kronen, Helme, Tiere, Drachen und mehr, alles nach Themen sortiert\n- Eigene Outfit-Seite in der Garderobe im Spiel, mit Bildern der Teile\n- Himmel-Qualität \"Automatisch\": passt sich selbst an deine FPS an\n\nUPDATE\n- Alle Hüte, Auren, Umhänge, Spuren, Körper-Effekte und Begleiter neu modelliert, passend zu den glatten Flügeln\n- 9 ältere Flügel neu gebaut. 13 doppelte entfernt, sie werden automatisch durch das passende neue Modell ersetzt\n- Schnellerer Spielstart\n- Der Himmel braucht deutlich weniger Rechenzeit\n- Auren und Spuren haben weniger Flächen und brauchen weniger Arbeitsspeicher\n- Das Leistungspaket zeigt nur noch Mods, die es für deine Minecraft-Version gibt\n\nBEHOBEN\n- Manche Cosmetics machten die 3D-Szene im Launcher schwarz\n- Gepunktete schwarze Linie am Himmel gegenüber der Sonne\n",
+ "signature": "rncFkWLyelkl+PdPDP//+BP8lv7Xao11VqS25tNq8ntIt5t+cxT/KzDsWUbhPAr5otCH0MbKN84O5r//pWfPCw=="
+}
