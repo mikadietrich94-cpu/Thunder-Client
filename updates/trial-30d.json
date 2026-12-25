@@ -1,10 +1,10 @@
 {
     "channel": "trial-30d",
-    "code": "50606",
-    "version": "5.5.106-beta",
-    "url": "files/trial-30d-50606.bin",
-    "sha256": "c595150ab1da98fdc54c6cb6dcfbceffa8ba074843f4e1ca9225baf56c14ec7d",
+    "code": "50613",
+    "version": "5.5.113-beta",
+    "url": "files/trial-30d-50613.bin",
+    "sha256": "c7a7b7afa08829288bb0d787f1013225d50606b07fe7b6c04634f967c39e9db6",
     "enc": "aes-gcm",
-    "sig": "xB6u8WJMX2axVYEe8h2QIS+L+02Zk/34ksZlS3+A+okJYDuni2TwfAlJsNCODbPxgUBf4t/biE3Mg4QeL+xQDg==",
-    "ts": 1797183438380
+    "sig": "RzPrFW/mosW4f+M8j1NEGg1fV5H+cH8Qd+8U42XpV9VSbv1U6whcEmHiKmBxULJjA1T6z/sP3RIunEWB1aJmBg==",
+    "ts": 1798239469364
 }
